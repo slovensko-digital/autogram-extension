@@ -11,6 +11,6 @@
   },
   "dependencies": {
     "autogram-sdk": "file:../autogram-sdk",
-    "firebase": "^12.16.0"
+    "firebase": "^13.5.1"
   }
 }
